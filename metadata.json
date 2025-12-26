@@ -1,0 +1,5 @@
+{
+  "name": "Inventory Buddy",
+  "description": "A mobile-first inventory management application for Depot, Store, and Bakery sections based on official PDF lists. Features easy quantity entry and export options to email or notes.",
+  "requestFramePermissions": []
+}
